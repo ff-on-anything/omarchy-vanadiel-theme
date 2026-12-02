@@ -1,41 +1,48 @@
-# Vana'diel — an Omarchy theme
+# Vana'diel
 
-A dark [Omarchy](https://omarchy.org) theme inspired by Final Fantasy XI: deep night-blue
-backgrounds, crystal-cyan accent, and soft pastel colors.
+A dark theme for [Omarchy](https://omarchy.org), based on Final Fantasy XI. It uses dark blue
+backgrounds, a light cyan accent, and soft pastel colors.
 
 ![Preview](preview.png)
 
 ## Install
 
+Run this in a terminal:
+
 ```bash
 omarchy theme install https://github.com/ff-on-anything/omarchy-vanadiel-theme.git
 ```
 
-Omarchy clones it to `~/.config/omarchy/themes/vanadiel` and applies it.
-Every app's colors (terminals, btop, Hyprland, Neovim, VS Code, the bar…) are generated from
-`colors.toml`.
+This downloads the theme and switches to it. Omarchy sets the colors for your terminal, bar,
+window borders, editors, and other apps from the theme's `colors.toml` file.
 
-Update with `omarchy theme update`, remove with `omarchy theme remove vanadiel`.
+To get the latest version, run `omarchy theme update`.
 
-## Contents
+To remove the theme, run `omarchy theme remove vanadiel`.
 
-| File | Purpose |
+## What's included
+
+| File | What it is |
 | --- | --- |
-| `colors.toml` | The palette everything is generated from |
-| `backgrounds/` | Wallpapers |
-| `preview.png` | Screenshot for this README |
+| `colors.toml` | The color palette |
+| `backgrounds/` | The wallpaper |
+| `preview.png` | The screenshot shown above |
 
-## Palette
+## Colors
 
-| Role | Color |
+| Use | Color |
 | --- | --- |
-| background | `#0b0c10` |
-| foreground | `#c4ced6` |
-| accent | `#8fd3d8` |
-| red / yellow / green | `#e08a9a` / `#e3c88e` / `#9ccfa8` |
-| cyan / blue / magenta | `#8fd3d8` / `#7fa3d6` / `#b3a0d9` |
+| Background | `#0b0c10` |
+| Text | `#c4ced6` |
+| Accent | `#8fd3d8` |
+| Red | `#e08a9a` |
+| Yellow | `#e3c88e` |
+| Green | `#9ccfa8` |
+| Cyan | `#8fd3d8` |
+| Blue | `#7fa3d6` |
+| Magenta | `#b3a0d9` |
 
 ## Credits
 
-FINAL FANTASY XI and its artwork © SQUARE ENIX CO., LTD. This is an unofficial fan theme and
-is not affiliated with Square Enix.
+Final Fantasy XI and its artwork are owned by Square Enix. This is a fan-made theme. It is
+not made or endorsed by Square Enix.
