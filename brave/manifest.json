@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Vana'diel",
+  "version": "0.1.0",
+  "description": "Dark theme based on Final Fantasy XI. Dark blue backgrounds, light cyan accent.",
+  "theme": {
+    "colors": {
+      "frame": [5, 6, 8],
+      "frame_inactive": [8, 9, 12],
+      "frame_incognito": [5, 6, 8],
+      "frame_incognito_inactive": [8, 9, 12],
+
+      "toolbar": [22, 26, 33],
+      "toolbar_text": [196, 206, 214],
+      "toolbar_button_icon": [143, 211, 216],
+
+      "tab_text": [235, 237, 237],
+      "tab_background_text": [96, 105, 110],
+      "tab_background_text_inactive": [74, 88, 102],
+      "tab_background_text_incognito": [179, 160, 217],
+      "tab_background_text_incognito_inactive": [74, 88, 102],
+
+      "bookmark_text": [196, 206, 214],
+
+      "omnibox_background": [11, 12, 16],
+      "omnibox_text": [209, 218, 221],
+
+      "ntp_background": [11, 12, 16],
+      "ntp_text": [196, 206, 214],
+      "ntp_link": [143, 211, 216],
+      "ntp_header": [30, 42, 51],
+
+      "button_background": [22, 26, 33]
+    },
+    "tints": {
+      "buttons": [0.51, 0.48, 0.70]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1
+    }
+  }
+}
